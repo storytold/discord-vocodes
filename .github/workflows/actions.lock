@@ -5,11 +5,11 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/lockfile.yml':
         - 'actions/checkout@v7.0.1'
-        - 'step-security/harden-runner@v2.22.4'
+        - 'step-security/harden-runner@v2.24.1'
     '.github/workflows/publish-to-gpr.yml':
         - 'actions/checkout@master'
         - 'machine-learning-apps/gpr-docker-publish@master'
-        - 'step-security/harden-runner@v2.22.4'
+        - 'step-security/harden-runner@v2.24.1'
 dependencies:
     'actions/checkout@master':
         ref: 'master'
@@ -26,8 +26,8 @@ dependencies:
         commit: 'sha1-11e1159641c3eddfa8837cd34c9e7ac701bfb68a'
         owner_id: 49846054
         repo_id: 206437187
-    'step-security/harden-runner@v2.22.4':
-        ref: 'v2.22.4'
-        commit: 'sha1-1d88384fd173af6ecb012dfd0264a306b711241a'
+    'step-security/harden-runner@v2.24.1':
+        ref: 'v2.24.1'
+        commit: 'sha1-2729a7c62761011636927c1fdd6ae297c79cf96c'
         owner_id: 88700172
         repo_id: 422287306
